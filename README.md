@@ -20,8 +20,10 @@ Rethink reads the project history it can access, flags missing evidence and comp
 
 | Skill | Location | Purpose |
 |---|---|---|
+| [Anti-Slop Writing](skills/anti-slop-writing/SKILL.md) | `skills/anti-slop-writing` | [Edit a draft](skills/anti-slop-writing/references/examples.md) for clarity while keeping the author's voice, facts and caveats. |
 | Image Generation | `skills/image-generation` | General source-grounded image generation and verification workflow. |
 | Product Hunt Launch Images | `skills/producthunt-launch-images` | 4-5 image launch carousel for developer tools and open-source projects. |
+| [Social Post Writing](skills/social-post-writing/SKILL.md) | `skills/social-post-writing` | [Adapt one story](skills/social-post-writing/references/examples.md) for different audiences or review a post before publishing. |
 | Technical Diagram Image | `skills/technical-diagram-image` | Dense technical architecture/reference diagram image for software projects. |
 | Rethink | `skills/rethink` | Recover the original goal and test a simpler way to reach it. |
 
