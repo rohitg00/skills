@@ -1,206 +1,35 @@
 ---
 name: image-generation
-description: Use when creating or editing raster images, visual concepts, product graphics, launch assets, diagrams, posters, thumbnails, reference sheets, UI mock images, or image prompts that need source-grounded claims, readable text, brand direction, and post-generation verification.
+description: Creates and edits standalone raster images and writes prompts for them. Use when someone asks for an illustration, photo edit, background removal, thumbnail, poster, product hero, screenshot-based release card or variations on a single visual.
 ---
 
-# Image Generation
+# Image generation and editing
 
-Use this skill for image work where the output should be a generated or edited bitmap image. This is the broad image workflow; use more specific skills when the request clearly asks for Product Hunt carousel images or dense technical diagram images.
+> $image-generation Make a wide release card from this screenshot. Keep the sync button legible. The only new text should be "Offline mode".
 
-## Routing
+Open the screenshot first. Pick a crop that shows the button in context. Place the title outside the product UI, then compare the result with the original at the size readers will see.
 
-- Use `producthunt-launch-images` for multi-image launch carousels.
-- Use `technical-diagram-image` for one dense architecture/reference diagram image.
-- Use this skill for everything else: concept art, product graphics, thumbnails, banners, social cards, hero images, illustration direction, UI mock images, image editing, and general image prompts.
+## Identify the deliverable
 
-## Required Workflow
+- **Create or edit.** Use the available image tool. Supply the actual source for edits. If a required image is missing, ask for it. Keep the original intact. If the image tool is unavailable, say so and provide a prompt identifying the necessary inputs.
+- **Prompt only.** Return a usable prompt and stop before rendering.
+- **Review only.** Inspect the supplied image and describe the specific changes that would help. Leave it unchanged.
 
-### 1. Define The Image Job
+This workflow covers one visual and its variants. A multi-frame launch story or a software architecture poster needs its own workflow. For an editable design, page implementation or vector source, honor the requested format.
 
-Capture:
+## Decide what the viewer should notice
 
-- User goal.
-- Audience.
-- Number of images.
-- Format/aspect ratio.
-- Style direction.
-- Brand constraints.
-- Required visible text.
-- Required facts, commands, dates, prices, metrics, or product claims.
-- Whether the task is image generation or image editing.
+1. Identify the audience, destination and one detail viewers should remember. Use the supplied size, crop, count, style and brand constraints. Resolve only gaps that affect the result.
+2. Separate creative choices from factual claims. For a real product or event, check names, copy, dates, logos, prices and UI against the supplied assets or authoritative sources. Omit unsupported details and keep private information out of public graphics. Present an invented interface only as an explicit concept.
+3. Choose a composition that makes the important detail visible. Specify the focal point, relative scale, lighting or illustration technique, palette and breathing room. Use the [composition guide](references/composition.md) for crops, transparency, type or difficult edits.
+4. Write down exactly what may change and what must stay fixed. Quote mandatory display text verbatim. For an edit, constrain the region and preserve the surrounding geometry, people, light and texture.
 
-If the image includes factual claims, inspect sources before prompting.
+## Inspect the finished image
 
-### 2. Build A Fact Sheet
+Open each result. Check the full frame for subject, layout, unintended additions and cropping. At intended display size, read the smallest required label. At full resolution, inspect details such as edges, reflections, fingers, logo geometry and letterforms where relevant.
 
-Use this when the image refers to a product, repo, company, event, person, or technical system:
+Compare edited regions with the source and inspect adjacent areas for unintended changes. Check the actual dimensions, file type and transparency when requested. A convincing preview alone cannot establish these properties.
 
-```text
-Subject:
-Audience:
-Use case:
-Required dimensions/aspect:
-Brand colors:
-Allowed logo/visual identity:
-Visible headline:
-Visible subtext:
-Verified facts:
-Commands/URLs/ports:
-Metrics/counts/dates:
-Source links/files:
-Unknowns to omit:
-Negative constraints:
-```
+If a check fails, correct the affected version using the original source and a narrower instruction. Inspect it again. Disclose any unmet requirement or check you could not perform.
 
-Never invent metrics, dates, commands, screenshots, logos, claims, or product UI. If a fact is not verified, omit it or label it as conceptual.
-
-### 3. Choose The Image Type
-
-| Type | Best structure |
-|---|---|
-| Product graphic | headline, product surface, proof chips, command strip |
-| Social card | one hook, one visual metaphor, one verified fact |
-| Thumbnail | large readable phrase, one focal object, high contrast |
-| Hero image | realistic subject/product, atmospheric background, no text-heavy layout |
-| Technical visual | topology, labels, arrows, source-grounded nodes |
-| Poster | compact header, sections, tables, diagrams, legend |
-| Edit | preserve key subject, list exact changes, list what must remain unchanged |
-
-### 4. Write The Prompt
-
-A strong prompt includes:
-
-- Subject and purpose.
-- Target format and aspect ratio.
-- Visual style.
-- Composition and layout.
-- Exact visible text.
-- Brand/color rules.
-- Source-grounded facts only.
-- What to avoid.
-- Verification priorities.
-
-Template:
-
-```text
-Create <number/type> image for <subject>.
-Use case: <launch/docs/social/reference/thumbnail/etc>.
-Audience: <who should understand it>.
-Format: <aspect ratio/dimensions if known>.
-
-Style: <specific visual style, product surface, screenshot, poster, editorial, technical, etc>.
-Composition: <foreground/midground/background, panels, cards, grid, table, diagram, focal object>.
-Visible text: "<exact text>".
-Facts to include: <verified facts only>.
-Brand/color rules: <colors and semantic meanings>.
-
-Negative constraints: no fake metrics, no malformed commands, no stock art, no unwanted logos, no tiny unreadable text, no unsupported claims.
-Verification priority: <what must be correct>.
-```
-
-### 5. Generate And Verify
-
-After generation, inspect the output for:
-
-- Correct subject.
-- Correct project/product/person name.
-- Readable required text.
-- Accurate commands, URLs, metrics, dates, and claims.
-- Brand consistency.
-- Layout fit.
-- No unwanted artifacts, broken UI, or unsupported claims.
-
-Regenerate only the failed image when possible. Make the next prompt shorter, more explicit, and more constrained around the failure.
-
-## Editing Existing Images
-
-For image edits:
-
-1. Identify what must change.
-2. Identify what must stay unchanged.
-3. Preserve identity, composition, lighting, and brand unless asked otherwise.
-4. Give exact edit instructions.
-5. Verify the edit did not damage important unchanged areas.
-
-Edit prompt template:
-
-```text
-Edit the provided image.
-Change: <specific changes>.
-Preserve: <faces/products/text/layout/colors/background/items>.
-Style match: <lighting, texture, camera, illustration style>.
-Avoid: <unwanted changes>.
-```
-
-## Text In Images
-
-Image models can mangle text. Keep visible text:
-
-- short.
-- large.
-- high contrast.
-- repeated only when necessary.
-- exact for commands, URLs, names, metrics.
-
-For text-heavy needs, prefer fewer words and more structure. If a dense table is required, consider a diagram-specific skill and verify carefully.
-
-## Color Semantics
-
-Use semantic color when the image explains a system:
-
-- Green: success, local, free, default, safe, verified.
-- Orange: optional, paid, external, model call, warning.
-- Blue: network, API, cloud, integration.
-- Red: error, blocked, risk, destructive path.
-- Gray/black: structure, labels, inactive states.
-
-State the semantic rule in the prompt when colors carry meaning.
-
-## Quality Bar
-
-The image should:
-
-- communicate the intended point within three seconds.
-- look specific to the subject, not generic.
-- avoid fake product evidence.
-- use realistic surfaces where possible.
-- keep text legible.
-- match the requested format.
-- survive a quick visual audit.
-
-## Output Format
-
-For a single image, return the absolute path:
-
-```text
-/absolute/path/to/image.png
-```
-
-For multiple images, return ordered paths:
-
-```text
-1. /absolute/path/01-name.png
-2. /absolute/path/02-name.png
-3. /absolute/path/03-name.png
-```
-
-## Common Pitfalls
-
-- Asking for too much tiny text.
-- Trusting generated text without visual review.
-- Inventing product metrics.
-- Using decorative color with no meaning.
-- Making generic hype art when the user needs proof.
-- Forgetting aspect ratio.
-- Editing too broadly and damaging what should stay unchanged.
-- Reusing outdated facts from memory.
-
-## Checklist
-
-- [ ] Image type selected.
-- [ ] Facts checked when claims appear.
-- [ ] Exact visible text specified.
-- [ ] Brand/color direction specified.
-- [ ] Negative constraints included.
-- [ ] Generated or edited image was visually checked.
-- [ ] Final answer returns usable file paths.
+Return the actual image or a working file link. For variants, preserve the requested order and name what differs. Delivering an image does not authorize publishing it.
