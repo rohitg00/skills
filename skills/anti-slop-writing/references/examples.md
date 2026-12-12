@@ -1,265 +1,89 @@
-# Before And After Examples
+# Worked edits
 
-Use these examples to calibrate the rewrite style. The after versions are not always shorter because shorter is not the goal. The goal is more specific, more direct, and less staged.
+Each example includes the material available to the editor. Details from one example belong only to that example.
 
-## Throat-Clearing Social Post
+## A launch with thin notes
 
-Before:
+**Original**
 
-```text
-Here's the thing: consistency is the secret to building an audience. It is not about posting more. It is about showing up with value every day.
-```
+> We're excited to announce the launch of Patchwork, a game-changing app for quilters.
 
-After:
+**Edit**
 
-```text
-Audience growth comes from repeatable usefulness. One clear post every week beats seven vague posts that all say "add value."
-```
+> We've launched Patchwork, an app for quilters.
 
-Why it works:
+If the writer wants a more useful announcement, ask what a quilter can do with it.
 
-- Removes the opener.
-- Replaces "secret" and "value" with a concrete contrast.
-- Keeps the point without fake drama.
+**Additional fact from the writer**
 
-## Launch Copy
+> You enter the size of your quilt and it calculates how much backing fabric to buy.
 
-Before:
+**Edit with that fact**
 
-```text
-We are excited to announce a game-changing platform that empowers creators to streamline their workflow and unlock new opportunities.
-```
+> We've launched Patchwork. Enter your quilt's dimensions to see how much backing fabric to buy.
 
-After:
+## A technical result
 
-```text
-We built a scheduling tool that lets creators plan a week of posts in one sitting, then adjust the calendar when a timely idea comes up.
-```
+**Original**
 
-Why it works:
+> It's important to note that after we changed the index, median search time in staging fell from 420 ms to 180 ms. We haven't measured production yet.
 
-- Names the product job.
-- Removes inflated claims.
-- Shows the workflow.
+**Edit**
 
-## LinkedIn Reflection
+> After we changed the index, median search time in staging fell from 420 ms to 180 ms. We haven't measured production yet.
 
-Before:
+Keep the environment and the statistic. The timing alone cannot establish the cause.
 
-```text
-I used to think leadership was about having all the answers. Now I know it is about asking the right questions. Let that sink in.
-```
+## An email with a real deadline
 
-After:
+**Original**
 
-```text
-The best manager I worked with did not answer first. She asked what we had already tried, what failed, and what would make the next attempt cheaper.
-```
+> I just wanted to reach out and see if you could possibly send me the signed lease by noon on Friday. Thanks, Jo.
 
-Why it works:
+**Edit**
 
-- Replaces the tidy lesson arc with a scene.
-- Names the behavior.
-- Removes the emphasis crutch.
+> Could you send me the signed lease by noon on Friday? Thanks, Jo.
 
-## X/Twitter Post
+The request stays polite and the recipient has the same deadline.
 
-Before:
+## A personal voice
 
-```text
-Hot take: newsletters are not dead. Boring newsletters are dead. The future belongs to people who know how to build trust.
-```
+**Original**
 
-After:
+> Honestly, I don't even know where to start. Dad kept the terrible blue mug I made him in fourth grade. He still uses it for his tea.
 
-```text
-Newsletters still work when readers know what they get: a useful idea, a real example, or a reason to think differently.
-```
+**Light edit**
 
-Why it works:
+> Dad kept the terrible blue mug I made him in fourth grade. He still uses it for his tea.
 
-- Cuts "hot take".
-- Avoids the binary setup.
-- Defines what "trust" means in practice.
+"Terrible" is doing real work. Keep it. If the writer wants to convey hesitation, the original opening can stay too.
 
-## Product Update
+## A procedure
 
-Before:
+**Original**
 
-```text
-This release makes the experience seamless, robust, and more intuitive for all users.
-```
+> In order to enable offline mode, simply run `sync --offline`. Do not close the window until the first sync finishes.
 
-After:
+**Edit**
 
-```text
-This release removes the import step, keeps drafts after refresh, and labels the settings people kept missing.
-```
+> To enable offline mode, run `sync --offline`. Keep the window open until the first sync finishes.
 
-Why it works:
+The command, sequence and warning survive.
 
-- Replaces vague adjectives with product changes.
-- Keeps the user's benefit visible.
+## A review without a rewrite
 
-## Email
+**Request**
 
-Before:
+> Review only. "Every store cut waste in half." Our records cover nine of 30 stores and measure the cost of discarded food.
 
-```text
-Just checking in to see if you had a chance to review my previous message. I would love to touch base and discuss next steps.
-```
+**Response**
 
-After:
+> "Every store" extends the claim beyond the nine stores in the records. "Waste" could mean weight or cost. Check whether the cost fell by half at each measured store or across the group before publishing.
 
-```text
-Did you get a chance to review the proposal? If the timing still works, I can send two dates for a 20-minute call.
-```
+## A message that already works
 
-Why it works:
+**Original**
 
-- Removes apology padding.
-- Makes the ask specific.
-- Keeps the tone polite.
+> Can you review my last message?
 
-## Documentation
-
-Before:
-
-```text
-This guide will walk you through how to leverage the configuration system to optimize your setup.
-```
-
-After:
-
-```text
-Use this guide to choose config values for local development, staging, and production.
-```
-
-Why it works:
-
-- Removes meta-commentary.
-- Names the user task.
-- Keeps the instruction plain.
-
-## Personal Post
-
-Before:
-
-```text
-Life has a funny way of teaching you lessons when you least expect it. Sometimes the journey is more important than the destination.
-```
-
-After:
-
-```text
-I missed the train and spent an hour walking through a city I usually rush through. The meeting still happened. I arrived calmer than I would have.
-```
-
-Why it works:
-
-- Replaces generic reflection with a moment.
-- Lets the lesson emerge from the scene.
-
-## Community Post
-
-Before:
-
-```text
-Nobody is talking about how hard it is to stay motivated in this space. The uncomfortable truth is that burnout is real.
-```
-
-After:
-
-```text
-I am seeing more people in this community pause projects after the first month. What helps you keep momentum when the early excitement wears off?
-```
-
-Why it works:
-
-- Removes sweeping authority.
-- Names the observed behavior.
-- Asks a specific community question.
-
-## Opinion
-
-Before:
-
-```text
-The answer is not more content. The answer is better positioning.
-```
-
-After:
-
-```text
-Publishing more will not help if readers cannot tell who the work is for.
-```
-
-Why it works:
-
-- Keeps the contrast because it is useful.
-- Uses a concrete reader problem.
-- Removes the staged reversal.
-
-## Technical Explanation
-
-Before:
-
-```text
-In today's fast-paced engineering landscape, teams need to leverage automation to streamline deployments and reduce operational friction.
-```
-
-After:
-
-```text
-Teams ship more safely when the deploy checklist runs the same way every time and stops on the first failed check.
-```
-
-Why it works:
-
-- Keeps the technical idea.
-- Replaces jargon with a concrete mechanism.
-- Names the safety benefit.
-
-## Instagram Caption
-
-Before:
-
-```text
-A beautiful reminder that the best moments are the ones we do not plan. Grateful for this journey.
-```
-
-After:
-
-```text
-We took the longer road because the main trail was closed. Worth it for this view.
-```
-
-Why it works:
-
-- Connects to the image.
-- Removes generic gratitude language.
-- Sounds like a person.
-
-## Strict Rewrite Pattern
-
-When rewriting, use this sequence:
-
-1. Write the core claim in one sentence.
-2. Add one concrete detail.
-3. Remove the opener.
-4. Replace jargon.
-5. Name the actor.
-6. Cut the fake conclusion.
-
-Template:
-
-```text
-Core claim:
-<what the draft is really saying>
-
-Concrete detail:
-<example, scene, number, mechanism, or consequence>
-
-Final:
-<rewritten version>
-```
+Return it unchanged. Adding a proposed meeting would commit the sender to something new.
