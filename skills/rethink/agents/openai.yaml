@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rethink"
+  short_description: "Recover the goal, simplify the work and test the result"
+  default_prompt: "Use $rethink on this project. Read the original history, question the major decisions, and show me the simplest approach that holds up in testing."
